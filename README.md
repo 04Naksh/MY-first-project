@@ -1,2 +1,14 @@
 # MY-first-project
-My first GITHUB practice Project
+This is my first GITHUB repository.
+## About 
+I am learning GitHub.
+## Skills
+- Project Management
+- Excel
+- GitHub
+
+
+
+
+
+
